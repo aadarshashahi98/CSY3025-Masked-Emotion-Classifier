@@ -1,0 +1,3 @@
+[User] -> (View: Streamlit/UI) -> (Controller: train/predict) -> (Model: Keras NN)
+                   ^                                               |
+                   |--------------------- metrics/plots -----------|

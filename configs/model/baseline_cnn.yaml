@@ -1,0 +1,20 @@
+model:
+  name: "baseline_cnn"
+  base: null
+  dropout: 0.3
+  l2: 0.0001
+
+optimizer:
+  name: "adam"
+  lr: 0.0005
+
+loss: "categorical_crossentropy"
+metrics: ["accuracy"]
+
+callbacks:
+  early_stopping:
+    monitor: "val_accuracy"
+    patience: 5
+  checkpoint:
+    filepath: "experiments/artifacts/model.keras"
+    monitor: "val_accuracy"

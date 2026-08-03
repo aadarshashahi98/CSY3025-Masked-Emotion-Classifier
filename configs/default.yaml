@@ -1,0 +1,20 @@
+# Global config
+seed: 42
+img_size: [224, 224]
+num_classes: 5   # increase if you add more emotions
+class_names: ["angry", "happy", "sad", "neutral", "surprise"]
+
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  # set to true if you want to auto-generate masked variants from unmasked faces
+  synthesize_masks: true
+  val_split: 0.15
+  test_split: 0.15
+  balance_strategy: "class_weight"  # or "undersample" / "oversample"
+
+train:
+  batch_size: 32
+  epochs: 20
+  augment: true
+  shuffle_buffer: 1000
